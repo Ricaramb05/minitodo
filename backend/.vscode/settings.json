@@ -1,0 +1,7 @@
+{
+    "python.defaultInterpreterPath": "E:/todo-full/backend/env/Scripts/python.exe",
+    "python.analysis.extraPaths": [
+        "E:/todo-full/backend/env/Lib/site-packages"
+    ],
+    "python.terminal.activateEnvironment": true
+}
